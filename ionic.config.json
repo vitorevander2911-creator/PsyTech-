@@ -1,0 +1,7 @@
+{
+  "name": "brenda",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
